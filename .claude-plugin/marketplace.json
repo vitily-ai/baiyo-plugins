@@ -1,0 +1,13 @@
+{
+  "name": "baiyo-plugins",
+  "owner": { "name": "Baiyo" },
+  "metadata": { "description": "Baiyo career journal tools and capture skills." },
+  "plugins": [
+    {
+      "name": "baiyo",
+      "description": "Build a long-term career journal with Baiyo.",
+      "source": "./plugins/baiyo",
+      "category": "productivity"
+    }
+  ]
+}

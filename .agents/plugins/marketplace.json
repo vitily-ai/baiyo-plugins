@@ -1,0 +1,12 @@
+{
+  "name": "baiyo-plugins",
+  "interface": { "displayName": "Baiyo" },
+  "plugins": [
+    {
+      "name": "baiyo",
+      "source": { "source": "local", "path": "./plugins/baiyo" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

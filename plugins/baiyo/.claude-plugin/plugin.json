@@ -1,0 +1,8 @@
+{
+  "name": "baiyo",
+  "version": "0.1.0",
+  "description": "Build your Baiyo career journal, fill in past roles and record recent work.",
+  "author": { "name": "Baiyo" },
+  "privacyPolicyUrl": "https://get.baiyo.app/privacy",
+  "homepage": "https://get.baiyo.app"
+}
