@@ -1,6 +1,6 @@
 {
   "name": "baiyo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "icon": "./assets/icon.png",
   "description": "Build your Baiyo career journal, fill in past roles and record recent work.",
   "author": { "name": "Baiyo" },
