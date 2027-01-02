@@ -1,4 +1,4 @@
-# Baiyo plugins
+# <img src="plugins/baiyo/assets/icon.png" width="36" height="36" align="absmiddle" alt=""> Baiyo plugins
 
 Official plugin configurations and skills for the [Baiyo Career Journal](https://get.baiyo.app).
 
