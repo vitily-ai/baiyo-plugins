@@ -32,10 +32,12 @@ def build(destination):
     }}}:
         raise ValueError("Expected only the public Baiyo MCP endpoint")
     packages = {"baiyo-capture.zip": {SKILL: skill}}
+    icon = (PLUGIN / "assets/icon.png").read_bytes()
     for host, manifest in (("claude", ".claude-plugin/plugin.json"),
                            ("openai", ".codex-plugin/plugin.json")):
         packages[f"baiyo-{host}.zip"] = {
             manifest: (PLUGIN / manifest).read_bytes(),
+            "assets/icon.png": icon,
             ".mcp.json": mcp,
             f"skills/{SKILL}": skill,
         }

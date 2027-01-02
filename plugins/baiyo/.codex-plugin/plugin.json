@@ -1,6 +1,6 @@
 {
   "name": "baiyo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build your Baiyo career journal, fill in past roles and record recent work.",
   "author": { "name": "Baiyo" },
   "homepage": "https://get.baiyo.app",
@@ -8,6 +8,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Baiyo",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
     "shortDescription": "Record your work in a long-term career journal.",
     "category": "Productivity",
     "defaultPrompt": ["Show my Baiyo journal outline and help me draft one entry. Wait for my approval before saving."]
